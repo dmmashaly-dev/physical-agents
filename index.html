@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأجهزة والعوامل الفيزيائية — كليات بريدة</title>
+<style>
+:root{--navy:#2a1a52;--gold:#f2b01e;--blue:#5b36c9;--teal:#8b5cf6;--bg:#eef4f8;--surface:#fff;--surface2:#f3f8fb;--line:#dbe7f0;--text:#16324a;--head:#07263f;--muted:#5b7488;--link:#5b36c9;--shadow:0 1px 2px rgba(8,42,70,.06),0 10px 30px rgba(8,42,70,.08)}
+:root[data-theme=dark]{--navy:#0b2d49;--bg:#0b1722;--surface:#122434;--surface2:#162c3f;--line:#223a50;--text:#d7e6f2;--head:#f1f7fc;--muted:#93aabd;--link:#6cc7ee;--shadow:0 12px 32px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Cairo,Tajawal,"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif}
+h1,h2,h3{color:var(--head);line-height:1.4}a{color:var(--link);overflow-wrap:anywhere}
+button,input{font:inherit}
+button{cursor:pointer;border:0;border-radius:14px;padding:10px 20px;font-weight:700;background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff}
+button.ghost{background:var(--surface);color:var(--link);border:2px solid var(--line)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+header{background:var(--navy);border-bottom:4px solid var(--gold);color:#fff}
+.top{max-width:1120px;margin:auto;display:flex;align-items:center;gap:10px;padding:12px 16px;flex-wrap:wrap}
+.seal{width:56px;height:56px;border-radius:14px;background:#fff;color:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;line-height:1.3;font-weight:800}
+.brand{margin-inline-end:auto}.brand b{display:block;font-size:18px}.brand span{font-size:13px;color:#cfe0ee}
+header button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:6px 12px;font-size:14px;border-radius:12px}
+main{max-width:1120px;margin:auto;padding:8px 16px 50px;min-height:70vh}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,28px);margin:18px 0;box-shadow:var(--shadow)}
+.homeTop{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:18px}
+.login{text-align:center}.login input{width:100%;margin:6px 0 14px;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--text);text-align:center;letter-spacing:.08em;font-weight:700}
+.login button{width:100%;padding:14px}.err{color:#c0392b;min-height:1.5em;margin:8px 0 0}
+.stage{position:relative;display:flex;justify-content:center;padding:20px 0;perspective:1100px}
+.book{width:min(290px,72%);border-radius:10px 20px 20px 10px;box-shadow:-10px 0 0 -2px #d9dfe6,0 30px 50px rgba(8,42,70,.35);background:#fff;transform:rotate(1.5deg);transition:transform .3s}
+.book:hover{transform:rotate(0) scale(1.02)}
+.chip{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px;box-shadow:var(--shadow);animation:bob 4.5s ease-in-out infinite}
+.chip.a{top:12%;inset-inline-start:0}.chip.b{top:48%;inset-inline-end:0;animation-delay:-1.5s}.chip.c{bottom:8%;inset-inline-start:4%;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.chip{animation:none}}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+.num{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px 8px;text-align:center;box-shadow:var(--shadow)}
+.num b{display:block;font-size:34px;color:var(--head);line-height:1.2}.num span{color:var(--muted);font-weight:600;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.chap{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.chap:hover{border-color:var(--teal)}.chap h3{margin:0;font-size:18px}.chap button{margin-top:auto}
+.no{align-self:flex-start;background:linear-gradient(135deg,var(--gold),#f3cd64);color:#3b2a00;border-radius:999px;padding:2px 14px;font-weight:800;font-size:13px}
+.badge{display:inline-block;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;background:var(--surface2);border:1px solid var(--line)}
+.badge.pass{background:#dff3e5;color:#116a2e}.badge.lock{background:#f8e6e6;color:#8a2b2b}
+.meter{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--gold))}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tabs button:not(.on){background:var(--surface);color:var(--head);border:2px solid var(--line)}
+.en{direction:ltr;text-align:left}
+article h2{font-size:20px;color:var(--link);scroll-margin-top:12px}article ul{padding-left:22px}article li.sub{margin-left:20px;list-style:circle}
+figure{margin:18px 0;text-align:center}figure img{max-width:100%;background:#fff;border-radius:14px;box-shadow:var(--shadow);cursor:zoom-in}
+details{margin:10px 0}summary{cursor:pointer;font-weight:700}details a{display:block}
+.q{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:16px;margin:12px 0}
+.q label{display:block;padding:8px 12px;border-radius:12px;border:1px solid transparent;cursor:pointer}.q label:hover{background:var(--surface2)}
+.q label.right{background:#dff3e5;color:#116a2e}.q label.wrong{background:#f8e6e6;color:#8a2b2b}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;white-space:nowrap}th{background:var(--surface2)}
+footer{background:#1c0f40;color:#dbe9f5;text-align:center;padding:26px 16px}footer a{color:#e3c777}
+#zoom{position:fixed;inset:0;background:#000d;display:none;overflow:auto;padding:12px;z-index:9;cursor:zoom-out}#zoom.on{display:block}#zoom img{display:block;margin:auto;width:max(100%,900px);background:#fff}
+@media(max-width:800px){.homeTop{grid-template-columns:1fr}.stage{order:-1}.nums{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== الشكل الجديد: ألوان الماء والمرجان + حركة ===== */
+:root{--navy:#2b1660;--gold:#f2a20c;--blue:#9d2f8f;--teal:#8b5cf6;--bg:#f6f4fd;--surface2:#f3f0fd;--line:#e2dbf5;--head:#22144a;--link:#5b2fc0}
+:root[data-theme=dark]{--navy:#1c0f40;--bg:#0f0b1d;--surface:#1a1430;--surface2:#231b40;--line:#362b5c;--head:#f5f1ff;--link:#c4b0ff}
+header{background:linear-gradient(120deg,var(--navy),#4c2fb0,#9d2f8f,var(--navy));background-size:300% 300%;animation:flow 14s ease infinite;border:0;position:relative;padding-bottom:20px}
+@keyframes flow{50%{background-position:100% 50%}}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:26px;overflow:hidden;direction:ltr}
+.wave svg{width:200%;height:100%;fill:var(--bg);animation:wave 9s linear infinite}
+.wave svg.w2{position:absolute;left:0;bottom:0;opacity:.45;animation-duration:15s;animation-direction:reverse}
+@keyframes wave{to{transform:translateX(-50%)}}
+.seal{animation:bob 5s ease-in-out infinite}
+button:not(:disabled){transition:transform .2s,box-shadow .2s,filter .2s}
+button:not(:disabled):hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 22px rgba(139,92,246,.35)}
+.login button{background:linear-gradient(90deg,var(--gold),#e8466f,var(--gold));background-size:200% 100%;animation:flow 5s ease infinite}
+.no{background:linear-gradient(135deg,var(--gold),#ffd166);color:#3a1204}
+.chap{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;border-top:4px solid var(--teal)}
+.chap:nth-child(4n+2){border-top-color:var(--gold)}.chap:nth-child(4n+3){border-top-color:#7c6cf0}.chap:nth-child(4n+4){border-top-color:#e8466f}
+.chap:hover{transform:translateY(-7px) rotate(-.4deg);box-shadow:0 20px 40px rgba(76,47,176,.22)}
+.num{transition:transform .25s}.num:hover{transform:translateY(-6px) scale(1.04)}.num b{color:var(--link)}
+.meter i{background:linear-gradient(90deg,var(--teal),#7c6cf0,var(--gold),var(--teal));background-size:200% 100%;animation:fill 1.2s ease-out,flow 4s ease infinite}
+@keyframes fill{from{width:0}}
+.reveal{opacity:0;transform:translateY(28px)}.reveal.in{opacity:1;transform:none;transition:opacity .6s,transform .6s}
+.homeTop{position:relative;isolation:isolate}
+.bubble{position:absolute;bottom:0;border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 30% 30%,#fff,rgba(139,92,246,.35) 60%,rgba(139,92,246,.15));animation:rise linear infinite}
+@keyframes rise{from{transform:translateY(20px);opacity:0}15%{opacity:.9}to{transform:translateY(-460px);opacity:0}}
+.pop{position:fixed;bottom:-30px;border-radius:50%;pointer-events:none;z-index:20;border:2px solid var(--teal);background:rgba(139,92,246,.2);animation:up 2.6s ease-in forwards}
+@keyframes up{to{transform:translateY(-105vh);opacity:0}}
+.book{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-14px) rotate(-1.5deg)}}
+/* التقويم */
+.alertW{border:2px solid var(--gold);background:linear-gradient(135deg,var(--surface),var(--surface2))}
+.alertW b.big{display:block;font-size:20px;color:var(--head)}
+.cal tr.cur td{background:rgba(255,122,89,.25);font-weight:800}.cal tr.off td{background:var(--surface2);color:var(--muted)}
+.cal th,.cal td{white-space:normal}@media(max-width:600px){.cal th,.cal td{font-size:12px;padding:6px 4px}}
+.cal tr{transition:background .2s}.cal tbody tr:hover td{background:rgba(139,92,246,.14)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="top">
+  <div class="seal"><span>بريدة</span><span>الكليات</span></div>
+  <div class="brand"><b id="bn"></b><span id="bd"></span></div>
+  <button id="out" hidden></button><button id="theme"></button><button id="lang"></button>
+</div><div class="wave" aria-hidden="true"><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30Q300 0 600 30T1200 30T1800 30T2400 30V60H0Z"/></svg><svg class=w2 viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30Q300 0 600 30T1200 30T1800 30T2400 30V60H0Z"/></svg></div></header>
+<main id="app"></main>
+<footer><b>د. محمد مشالي، دكتوراه</b><br>أستاذ مساعد العلاج الطبيعي — قسم العلاج الطبيعي، كليات بريدة<br>📞 <a href="tel:+966597282027" dir="ltr">+966 59 728 2027</a> · ✉️ <a href="mailto:dmmashaly@gmail.com">dmmashaly@gmail.com</a><br><small>© 2026 كليات بريدة الأهلية – الأجهزة والعوامل الفيزيائية</small></footer>
+<div id="zoom"><img alt=""></div>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="demo.js" onerror="this.remove()"></script>
+<script>
+const T={ar:{week:'الأسبوع',off:'إجازة',now:'أنت الآن في',starts:'يبدأ الفصل الدراسي الثاني',ended:'انتهى الفصل الدراسي',alert:'تنبيه الأسبوع الدراسي',next:'التالي',left:'يوم متبقية حتى الاختبارات النهائية',cal:'التقويم الأكاديمي',calSub:'الفصل الدراسي الثاني 1448/1449 هـ · 19 أسبوعاً · 17 يناير – 24 يونيو 2027',from:'من (الأحد)',to:'إلى (الخميس)',notes:'ملاحظات',col:'كليات بريدة',dep:'قسم العلاج الطبيعي',title:'الأجهزة والعوامل الفيزيائية',sub:'سجّل دخولك لمتابعة الكتاب والأنشطة والاختبارات',code:'الكود الشخصي',ph:'الكود الخاص بك',in:'تسجيل الدخول ←',out:'خروج',dark:'🌙 داكن',light:'☀️ فاتح',badCode:'الكود غير صحيح.',net:'تعذّر الاتصال، حاول مرة أخرى.',nocfg:'المنصة لم تُربط بعد (config.js).',wait:'لحظة…',demo:'نسخة تجربة: DEMO2026 للطالب، ADMIN2026 للدكتور',chs:'فصول',mcq:'سؤال اختبار',figs:'صورة وشكل',pages:'صفحة من الكتاب',list:'🗂️ فصول الكتاب',ch:'الفصل',open:'افتح الفصل',locked:'🔒 اجتز اختبار الفصل السابق',passed:'✓ ناجح',best:'أفضل درجة',hello:'أهلاً',prog:'تقدمك',done:'فصول مجتازة',time:'وقت الدراسة',min:'دقيقة',read:'الشرح',act:'الأنشطة',quiz:'الاختبار',lo:'مخرجات التعلم',toc:'محتويات الفصل',lab:'النشاط العملي',essay:'أسئلة مقالية',vids:'فيديوهات وروابط',submit:'تسليم الإجابات',all:'أجب عن كل الأسئلة أولاً.',score:'درجتك',pass:'ناجح، تم فتح الفصل التالي',fail:'تحتاج 60٪ للنجاح',retry:'إعادة المحاولة',home:'→ لوحة دراستك',search:'ابحث في الفصول المفتوحة (بالإنجليزية)…',none:'لا توجد نتائج',refs:'المراجع',assign:'التكليفات',admin:'لوحة الدكتور',name:'الاسم',acad:'الرقم الجامعي',avg:'متوسط الأفضل',csv:'تنزيل CSV',students:'عدد الطلاب',started:'بدأوا',finished:'أنهوا الكل'},
+en:{week:'Week',off:'Break',now:'This is',starts:'Second semester starts',ended:'The semester has ended',alert:'Study week alert',next:'Next',left:'days until final exams',cal:'Academic calendar',calSub:'Second semester 1448/1449 H · 19 weeks · 17 January – 24 June 2027',from:'From (Sun)',to:'To (Thu)',notes:'Notes',col:'Buraydah Colleges',dep:'Physical Therapy Department',title:'Physical Agents',sub:'Sign in to study the book, activities and tests',code:'Personal code',ph:'YOUR CODE',in:'Sign in →',out:'Sign out',dark:'🌙 Dark',light:'☀️ Light',badCode:'Wrong code.',net:'Connection failed, try again.',nocfg:'The platform is not connected yet (config.js).',wait:'Please wait…',demo:'Preview: DEMO2026 (student), ADMIN2026 (instructor)',chs:'Chapters',mcq:'Test questions',figs:'Figures',pages:'Book pages',list:'🗂️ Chapters',ch:'Chapter',open:'Open chapter',locked:'🔒 Pass the previous test',passed:'✓ Passed',best:'Best score',hello:'Welcome',prog:'Your progress',done:'Chapters passed',time:'Study time',min:'min',read:'Lesson',act:'Activities',quiz:'Test',lo:'Learning outcomes',toc:'In this chapter',lab:'Lab',essay:'Essay questions',vids:'Videos and links',submit:'Submit answers',all:'Answer all questions first.',score:'Your score',pass:'Passed. Next chapter unlocked',fail:'You need 60% to pass',retry:'Try again',home:'← Your dashboard',search:'Search open chapters…',none:'No results',refs:'References',assign:'Assignments',admin:'Instructor dashboard',name:'Name',acad:'Academic no.',avg:'Average best',csv:'Download CSV',students:'Students',started:'Started',finished:'Finished all'}};
+const AR=["مقدمة في العوامل الفيزيائية", "التئام الأنسجة", "العلاج بالبرودة", "العلاج الحراري السطحي", "الموجات فوق الصوتية العلاجية", "العلاج بالموجات التصادمية", "الإنفاذ الحراري بالموجات القصيرة", "العلاج بالليزر", "الأشعة فوق البنفسجية"];
+const B=window.BOOK,$=s=>document.querySelector(s),app=$('#app');
+const pref=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+let lang=pref('ea_lang')||'ar',theme=pref('ea_theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),ME=null,timer;
+const t=k=>T[lang][k],esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const title=i=>lang=='ar'?AR[i]:B.ch[i].en,demoOn=()=>!window.API_URL&&!!window.DEMO;
+async function api(action,...args){
+  if(demoOn())return window.DEMO(action,args);
+  if(!window.API_URL)return{ok:false,error:'nocfg'};
+  try{const r=await fetch(window.API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,args})});return await r.json()}catch(e){return{ok:false,error:'net'}}
+}
+function chrome(){const d=document.documentElement;d.lang=lang;d.dir=lang=='ar'?'rtl':'ltr';d.dataset.theme=theme;
+  $('#bn').textContent=t('col');$('#bd').textContent=t('dep');$('#lang').textContent=lang=='ar'?'🌐 English':'🌐 العربية';$('#theme').textContent=theme=='dark'?t('light'):t('dark');$('#out').textContent=t('out');$('#out').hidden=!ME}
+function blocks(bl){let h='',ul=false,n=0;for(const[k,v]of bl){const li=k=='li'||k=='li2';if(li&&!ul){h+='<ul>';ul=true}if(!li&&ul){h+='</ul>';ul=false}
+  if(k=='img')h+=`<figure><img loading="lazy" src="${v}" alt="Figure from the book"></figure>`;else if(k=='h')h+=`<h2 id="s${n++}">${esc(v)}</h2>`;else if(li)h+=`<li class="${k=='li2'?'sub':''}">${esc(v)}</li>`;else h+=`<p>${esc(v)}</p>`}return h+(ul?'</ul>':'')}
+const link=u=>`<p class="en"><a href="${esc(u)}" target="_blank" rel="noopener">${u.includes('youtu')?'▶':'🔗'} ${esc(u)}</a></p>`;
+const num=(v,l)=>`<div class="num"><b>${v}</b><span>${l}</span></div>`;
+/* التقويم الأكاديمي — الفصل الدراسي الثاني 1448/1449 (من موقع التمارين العلاجية) */
+const DAY=864e5,WK=[['2027-01-17',1],['2027-01-24',2],['2027-01-31',3],['2027-02-07',4],['2027-02-14',5,'رمضان','Ramadan'],['2027-02-21',6,'يوم التأسيس: 22 فبراير','Founding Day: 22 Feb'],
+['2027-02-26',0,'إجازة عيد الفطر — تُستأنف الدراسة الأحد 14 مارس','Eid al-Fitr break — classes resume 14 March','2027-03-13'],['2027-03-14',7],['2027-03-21',8],['2027-03-28',9],['2027-04-04',10],['2027-04-11',11],['2027-04-18',12],['2027-04-25',13],['2027-05-02',14],
+['2027-05-07',0,'إجازة عيد الأضحى — تُستأنف الدراسة الأحد 23 مايو','Eid al-Adha break — classes resume 23 May','2027-05-22'],['2027-05-23',15],['2027-05-30',16],['2027-06-06',17],['2027-06-13',18],['2027-06-20',19,'الاختبارات النهائية — نهاية الفصل الدراسي الثاني','Final exams — end of second semester']]
+.map(([a,n,ar,en,b])=>{const s=new Date(a+'T00:00:00');return{n,ar,en,s,e:b?new Date(b+'T00:00:00'):new Date(+s+4*DAY)}});
+const fmt=d=>d.toLocaleDateString(lang=='ar'?'ar-EG-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric'});
+function calendar(){const now=new Date();now.setHours(0,0,0,0);
+  let cur=-1;WK.forEach((w,i)=>{if(now>=w.s&&(i==WK.length-1?now<=w.e:now<WK[i+1].s))cur=i});
+  const next=WK.find(w=>w.s>now),label=w=>w.n?t('week')+' '+w.n:t('off'),finals=WK[WK.length-1].s,left=Math.round((finals-now)/DAY);
+  const head=cur>=0?t('now')+': '+label(WK[cur]):now<WK[0].s?t('starts')+' '+fmt(WK[0].s):t('ended');
+  return `<div class="card alertW"><h2>📅 ${t('alert')}</h2><b class="big">${head}</b>${next?`<div>${t('next')}: ${label(next)} — ${fmt(next.s)}</div>`:''}${left>0?`<div><b>${left}</b> ${t('left')} (${fmt(finals)})</div>`:''}</div>
+  <div class="card"><h2>🗓️ ${t('cal')}</h2><p>${t('calSub')}</p><div class="scroll"><table class="cal"><thead><tr><th>${t('week')}</th><th>${t('from')}</th><th>${t('to')}</th><th>${t('notes')}</th></tr></thead><tbody>${WK.map((w,i)=>`<tr class="${i==cur?'cur':w.n?'':'off'}"><td>${w.n||t('off')}</td><td>${fmt(w.s)}</td><td>${fmt(w.e)}</td><td>${(lang=='ar'?w.ar:w.en)||''}</td></tr>`).join('')}</tbody></table></div></div>`}
+/* الحركة */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function animate(){
+  const top=$('.homeTop');if(top&&!calm)for(let i=0;i<14;i++){const b=document.createElement('i');b.className='bubble';const z=8+Math.random()*30;b.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*92}%;animation-duration:${5+Math.random()*7}s;animation-delay:-${Math.random()*9}s`;top.append(b)}
+  const els=app.querySelectorAll('.chap,.nums .num,div.card');
+  if(!calm&&window.IntersectionObserver){const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.classList.remove('reveal','in'),700)}}),{threshold:.05});
+    els.forEach(el=>{if(!el.closest('.homeTop')){el.classList.add('reveal');io.observe(el)}})}
+  if(!calm)app.querySelectorAll('.num b').forEach(el=>{const txt=el.textContent;if(!/^\d+$/.test(txt)||txt==='0')return;const end=+txt,t0=performance.now();
+    const step=n=>{const p=Math.min(1,(n-t0)/900);el.textContent=Math.round(end*p);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+function celebrate(){if(calm)return;for(let i=0;i<30;i++){const b=document.createElement('i');b.className='pop';const z=10+Math.random()*28;b.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*95}vw;animation-delay:${Math.random()}s`;document.body.append(b);setTimeout(()=>b.remove(),3800)}}
+function login(){
+  const figs=B.ch.reduce((a,c)=>a+c.blocks.concat(c.lab).filter(b=>b[0]=='img').length,0),mcq=B.ch.reduce((a,c)=>a+c.n,0);
+  app.innerHTML=`<div class="homeTop"><form class="card login" id="f"><h1>${t('title')}</h1><p class="en" style="text-align:center">Electrotherapy (I) 351 RHS – Buraydah Private Colleges</p><p>${t('sub')}</p>
+  <label for="code"><b>${t('code')}</b></label><input id="code" placeholder="${t('ph')}" autocomplete="off"><button>${t('in')}</button><p class="err" role="alert"></p>${demoOn()?`<small>${t('demo')}</small>`:''}</form>
+  <div class="stage"><img class="book" src="cover.jpg" alt="Physical Agents book cover"><span class="chip a">📝 ${mcq} ${t('mcq')}</span><span class="chip b">📊 ${t('prog')}</span><span class="chip c">📖 ${B.ch.length} ${t('chs')}</span></div></div>
+  <div class="nums">${num(B.ch.length,t('chs'))}${num(mcq,t('mcq'))}${num(figs,t('figs'))}${num(187,t('pages'))}</div>
+  <div class="card"><h2>${t('list')}</h2><div class="grid">${B.ch.map((c,i)=>`<div class="chap"><span class="no">${t('ch')} ${i+1}</span><h3>${title(i)}</h3><details><summary>${t('lo')}</summary><ul class="en">${c.lo.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details></div>`).join('')}</div></div>${calendar()}`;
+  $('#f').onsubmit=async e=>{e.preventDefault();const code=$('#code').value.trim(),err=$('.err'),btn=$('#f button');if(!code)return;btn.disabled=true;err.textContent=t('wait');
+    const r=await api('login',code);btn.disabled=false;
+    if(!r.ok){err.textContent=r.error=='code'?t('badCode'):r.error=='nocfg'?t('nocfg'):t('net');return}
+    ME={code,...r};location.hash='#/';route()};
+}
+function dash(){const d=ME.dashboard;
+  app.innerHTML=`<div class="card"><h2>${t('hello')} ${esc(ME.name)} 👋</h2><p>${t('prog')}: ${Math.round(d.passedCount*100/B.ch.length)}%</p><div class="meter"><i style="width:${d.passedCount*100/B.ch.length}%"></i></div></div>
+  <div class="nums">${num(`<bdi>${d.passedCount}/${B.ch.length}</bdi>`,t('done'))}${num(Math.round(d.totalStudy/60),t('time')+' ('+t('min')+')')}${num(d.chapters.reduce((a,c)=>a+c.attempts,0),t('quiz'))}${num(d.pass+'%',lang=='ar'?'درجة النجاح':'Pass mark')}</div>
+  <input id="find" type="search" placeholder="${t('search')}" aria-label="${t('search')}" style="width:100%;padding:12px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--text)"><div id="res"></div>
+  <div class="card"><h2>${t('list')}</h2><div class="grid">${d.chapters.map((s,i)=>`<div class="chap"><span class="no">${t('ch')} ${i+1}</span><h3>${title(i)}</h3><div>${s.passed?`<span class="badge pass">${t('passed')}</span> `:''}${s.best!=null?`<span class="badge">${t('best')}: ${s.best}%</span>`:''}</div>
+  ${s.unlocked?`<button onclick="location.hash='#/c/${i}'">${t('open')}</button>`:`<span class="badge lock">${t('locked')}</span>`}</div>`).join('')}</div></div>
+  <div class="card"><details><summary>${t('assign')}</summary><div class="en">${blocks(B.assign)}</div></details><details><summary>TECAR Therapy (Advanced methods)</summary><div class="en">${blocks(B.refs)}</div>${B.reflinks.map(link).join('')}</details></div>${calendar()}`;
+  $('#find').oninput=e=>{const q=e.target.value.trim().toLowerCase(),hits=[];if(q.length>2)B.ch.forEach((c,i)=>{if(!d.chapters[i].unlocked)return;let s=-1,h='';c.blocks.forEach(([k,v])=>{if(k=='h'){s++;h=v}if(k!='img'&&hits.length<15){const p=v.toLowerCase().indexOf(q);if(p>=0)hits.push(`<a class="chap en" style="margin-top:8px" href="#/c/${i}/read/${s}"><b>Chapter ${i+1} · ${esc(h)}</b>…${esc(v.slice(Math.max(0,p-50),p+90))}…</a>`)}})});
+    $('#res').innerHTML=q.length>2?hits.join('')||`<p>${t('none')}</p>`:''}}
+function chapter(i,tab,sec){const c=B.ch[i],s=ME.dashboard.chapters[i];if(!c||!s.unlocked)return dash();
+  app.innerHTML=`<p><a href="#/">${t('home')}</a></p><h1>${t('ch')} ${i+1}: ${title(i)}</h1><div class="tabs">${['read','act','quiz'].map(k=>`<button class="${k==tab?'on':''}" onclick="location.hash='#/c/${i}/${k}'">${t(k)}</button>`).join('')}</div><div id="body"></div>`;
+  const body=$('#body');
+  if(tab=='quiz')return quiz(i);
+  if(tab=='act')body.innerHTML=`<div class="card"><h2>${t('lab')}</h2><article class="en">${blocks(c.lab)}</article></div><div class="card"><h2>${t('essay')}</h2><ol class="en">${c.essay.map(q=>`<li>${esc(q)}</li>`).join('')}</ol></div>${c.links.length?`<div class="card"><h2>${t('vids')}</h2>${c.links.map(link).join('')}</div>`:''}`;
+  else{body.innerHTML=`<div class="card"><b>${t('lo')}</b><ul class="en">${c.lo.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><details><summary>${t('toc')}</summary><div class="en">${c.blocks.filter(b=>b[0]=='h').map((h,n)=>`<a href="#/c/${i}/read/${n}">${esc(h[1])}</a>`).join('')}</div></details></div><article class="card en">${blocks(c.blocks)}</article><p><button onclick="location.hash='#/c/${i}/quiz'">${t('quiz')}</button></p>`;
+    if(sec>=0)document.getElementById('s'+sec)?.scrollIntoView()}
+  timer=setInterval(async()=>{if(document.hidden)return;const r=await api('addStudyTime',ME.code,i,30);if(r.ok){s.study+=30;ME.dashboard.totalStudy+=30}},30000)}
+async function quiz(i){const body=$('#body');body.textContent=t('wait');const r=await api('getQuiz',ME.code,i);if(!body.isConnected)return;
+  if(!r.ok){body.textContent=t('net');return}
+  body.innerHTML=`<form id="qf">${r.questions.map((q,n)=>`<div class="q en"><b>${n+1}. ${esc(q.q)}</b>${q.options.map((o,k)=>`<label><input type="radio" name="q${n}" value="${k}"> ${'ABCD'[k]}. ${esc(o)}</label>`).join('')}</div>`).join('')}<button>${t('submit')}</button><div id="msg" aria-live="polite"></div></form>`;
+  const f=$('#qf');f.onsubmit=async e=>{e.preventDefault();const a=r.questions.map((q,n)=>f.querySelector(`[name=q${n}]:checked`)?.value),btn=f.querySelector('button'),msg=$('#msg');
+    if(a.includes(undefined)){msg.textContent=t('all');return}btn.disabled=true;msg.textContent=t('wait');
+    const x=await api('submitQuiz',ME.code,i,a.map(Number));
+    if(!x.ok){btn.disabled=false;msg.textContent=t('net');return}
+    ME.dashboard=x.dashboard;if(x.passed)celebrate();
+    x.review.forEach((v,n)=>{const l=f.querySelectorAll('.q')[n].querySelectorAll('label');l[v.right].classList.add('right');l[v.right].append(' ✓');if(v.mine!=v.right){l[v.mine].classList.add('wrong');l[v.mine].append(' ✗')}});
+    f.querySelectorAll('input').forEach(n=>n.disabled=true);btn.hidden=true;
+    msg.innerHTML=`<h2>${t('score')}: <bdi>${x.score} / ${x.total}</bdi> (${x.percent}%)</h2><p>${x.passed?t('pass'):t('fail')}</p><button type="button" id="re">${t('retry')}</button>`;$('#re').onclick=()=>{quiz(i);scrollTo(0,0)}}}
+function admin(){const S=ME.students,avg=s=>{const a=s.chapters.map(c=>c.best).filter(v=>v!=null);return a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):''};
+  const rows=[[t('name'),t('acad'),t('code'),t('time')+' ('+t('min')+')',t('done'),t('avg'),...B.ch.map((c,i)=>t('ch')+' '+(i+1))],...S.map(s=>[s.name,s.academic,s.code,Math.round(s.totalStudy/60),s.passedCount,avg(s),...s.chapters.map(c=>c.best??'')])];
+  app.innerHTML=`<h1>${t('admin')}</h1><div class="nums">${num(S.length,t('students'))}${num(S.filter(s=>s.totalStudy||s.chapters.some(c=>c.attempts)).length,t('started'))}${num(S.filter(s=>s.passedCount==B.ch.length).length,t('finished'))}${num(Math.round(S.reduce((a,s)=>a+s.totalStudy,0)/60),t('time')+' ('+t('min')+')')}</div>
+  <div class="card"><button id="csv">${t('csv')}</button><div class="scroll"><table>${rows.map((r,n)=>`<tr>${r.map(v=>n?`<td>${esc(v)}</td>`:`<th>${v}</th>`).join('')}</tr>`).join('')}</table></div></div>`;
+  $('#csv').onclick=()=>{const q=v=>{v=String(v);if(/^[=+\-@]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'},a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download='physical-agents-students.csv';a.click()}}
+function route(){clearInterval(timer);chrome();const p=location.hash.split('/');scrollTo(0,0);
+  if(!ME){login();animate()}else if(ME.admin){admin();animate()}else if(p[1]=='c')chapter(+p[2],p[3]||'read',p[4]===undefined?-1:+p[4]);else{dash();animate()}}
+$('#lang').onclick=()=>{lang=lang=='ar'?'en':'ar';pref('ea_lang',lang);route()};
+$('#theme').onclick=()=>{theme=theme=='dark'?'light':'dark';pref('ea_theme',theme);chrome()};
+$('#out').onclick=()=>{ME=null;location.hash='';route()};
+document.addEventListener('click',e=>{if(e.target.matches('figure img')){$('#zoom img').src=e.target.src;$('#zoom').classList.add('on')}else if(e.target.closest('#zoom'))$('#zoom').classList.remove('on')});
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
